@@ -47,7 +47,7 @@ Number sequences in this game are the numbers N1, N2, N3, which follow the follo
 **HARD**
 
 - Each number:
-  - is a prime number. The first 1000 prime numbers can be found here https://www.di-mgt.com.au/primes1000.html , and can be hard-coded. There could be a few more numbers up to 9999. 
+  - is a prime number. The first 1000 prime numbers can be found here https://www.di-mgt.com.au/primes1000.html , and can be hard-coded. There could be a few more numbers up to 9999.
   - N1 prev < N1 (each try requires a bigger number than the previous try)
   - N1 < N2 < N3
 - Each number:
